@@ -1,4 +1,5 @@
 USE="$USE -pipewire"      # Does not build currently
 USE="$USE nsw"            # Nintendo Switch adjustments
+USE="$USE libretro"       # Just for fun
 
 PORTAGE_BINHOST="http://bell.7u.org/pub/gentoo-switch/packages/"
