@@ -1,35 +1,33 @@
 # Use slower version with vulkan enabled
 =sys-libs/jetson-tx1-drivers-32.7.1-r2  ~arm64
 
-
 # Admin
-=net-ftp/filezilla-3.71.1 ~arm64
-=dev-libs/libfilezilla-0.57.0 ~arm64
-=net-libs/fzssh-1.4.0 ~arm64
-=dev-perl/Cairo-GObject-1.5.0-r1 ~arm64
-=app-antivirus/fangfrisch-1.9.3 **
-=dev-perl/Gtk3-0.38.0-r1 ~arm64
-=sys-block/gparted-1.7.0 ~arm64
-=dev-perl/Cairo-1.109.0-r1 ~arm64
-=sys-apps/gsmartcontrol-2.0.1 **
-=dev-perl/LWP-UserAgent-Cached-0.80.0 **
-=app-antivirus/clamtk-6.18-r2 **
-=dev-perl/Glib-Object-Introspection-0.52.0 ~arm64
 =app-admin/testdisk-7.2 ~arm64
+=app-antivirus/clamtk-6.18-r2 **
+=app-antivirus/fangfrisch-1.9.3 **
 =app-misc/evtest-1.36 ~arm64
+=dev-libs/libfilezilla-0.57.0 ~arm64
+=dev-perl/Cairo-1.109.0-r1 ~arm64
+=dev-perl/Cairo-GObject-1.5.0-r1 ~arm64
+=dev-perl/Glib-Object-Introspection-0.52.0 ~arm64
+=dev-perl/Gtk3-0.38.0-r1 ~arm64
+=dev-perl/LWP-UserAgent-Cached-0.80.0 **
 =games-util/joystick-1.8.1 ~*
+=media-video/guvcview-2.2.2 *
 =net-analyzer/nettop-0.2.3-r2 ~arm64
 =net-fs/autofs-5.1.9-r2 ~arm64
-=sys-apps/gsmartcontrol-1.1.4-r1 *
+=net-ftp/filezilla-3.71.1 ~arm64
+=net-libs/fzssh-1.4.0 ~arm64
+=sys-apps/gsmartcontrol-2.0.1 **
 =sys-block/f3-9.0 ~arm64
-=sys-block/gparted-1.6.0-r1 ~arm64
+=sys-block/gparted-1.7.0 ~arm64
+=sys-fs/ddrescue-1.30 ~arm64
+=sys-fs/ext4magic-0.3.2-r2 ~arm64
 =sys-fs/exfatprogs-1.4.5 ~arm64
 =sys-power/acpilight-1.2-r5 *
 =sys-power/powertop-2.15 ~arm64
-=sys-fs/ddrescue-1.30 ~arm64
-=sys-fs/ext4magic-0.3.2-r2 ~arm64
-=x11-misc/autorandr-1.15-r1 *
 =x11-drivers/xf86-input-joystick-1.6.4 ~arm64
+=x11-misc/autorandr-1.15-r1 *
 
 # Audio
 =media-sound/pavucontrol-6.1-r1 ~arm64
@@ -62,7 +60,6 @@
 =xfce-extra/xfce4-panel-profiles-1.1.1-r1 ~*
 =xfce-extra/xfce4-taskmanager-1.6.0-r1 ~arm64
 
-
 # Wayland
 =dev-libs/libscfg-0.2.0 ~arm64
 =gui-libs/libsfdo-0.1.4 ~arm64
@@ -86,15 +83,15 @@
 =dev-games/physfs-3.2.0 ~arm64
 
 # required by games-action/supertuxkart
-=games-action/supertuxkart-1.3 ~arm64
 =dev-cpp/libmcpp-2.7.2_p5-r2 ~arm64
 =dev-libs/angelscript-2.39.0 ~arm64
+=games-action/supertuxkart-1.3 ~arm64
 
 # WII Emulator games-emulation/dolphin
 =media-libs/cubeb-0.2_p20260421 ~arm64
+=media-libs/libsdl3-3.2.26 ~arm64
 =media-libs/libsfml-3.0.1 ~arm64
 =net-libs/enet-1.3.18 ~arm64
-=media-libs/libsdl3-3.2.26 ~arm64
 
 # dosbox / dosbox-x
 =games-emulation/dosbox-staging-0.83.1 ~*

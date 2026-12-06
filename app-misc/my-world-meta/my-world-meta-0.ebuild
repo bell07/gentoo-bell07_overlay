@@ -159,7 +159,7 @@ RDEPEND+=" admin? (
 
 	gui? (
 		app-antivirus/clamtk
-		media-video/cheese
+		media-video/guvcview
 		net-analyzer/wireshark
 		net-ftp/filezilla
 		sys-apps/gsmartcontrol
