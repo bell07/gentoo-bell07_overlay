@@ -23,14 +23,14 @@ SRC_URI="https://github.com/evlaV/linux-integration/archive/refs/tags/${KERNELVE
 RESTRICT="nomirror"
 S="${WORKDIR}"/linux-integration-"${KERNELVERSION}"-valve"${VALVEVERSION}"
 
-KEYWORDS="amd64"
+KEYWORDS="~amd64"
 
 pkg_setup() {
 	ewarn
 	ewarn "${PN} is *not* supported by the Gentoo Kernel Project in any way."
 	ewarn
 	ewarn "The original kernel configuration can be found at:"
-	ewarn "https://github.com/evlaV/jupiter/blob/main/linux-neptune-616"
+	ewarn "https://github.com/evlaV/jupiter/blob/main/linux-neptune-72"
 	ewarn
 	kernel-2_pkg_setup
 }

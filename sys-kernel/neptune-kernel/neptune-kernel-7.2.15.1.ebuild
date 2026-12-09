@@ -16,7 +16,7 @@ VALVEVERSION="${PV##*.}"
 
 CONFIGVERSION="${KERNELVERSION%.*}"
 CONFIG_VER="${CONFIGVERSION//./}"
-CONFIG_COMMIT="c41b9f0c071307b397aacb20f8379653e7bcc5a6"
+CONFIG_COMMIT="1e84eb7b3cea2c3c272c2ae764e3b93b7c8841c7"
 
 DESCRIPTION="Valve SteamOS kernel with Gentoo patches"
 HOMEPAGE="https://github.com/evlaV/linux-integration"

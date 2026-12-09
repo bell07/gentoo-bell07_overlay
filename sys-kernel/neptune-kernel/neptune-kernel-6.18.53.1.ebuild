@@ -28,7 +28,7 @@ SRC_URI+="
 RESTRICT="nomirror"
 S="${WORKDIR}"/linux-integration-"${KERNELVERSION}"-valve"${VALVEVERSION}"
 
-KEYWORDS="-* ~amd64"
+KEYWORDS="-* amd64"
 IUSE="debug"
 
 BDEPEND="
