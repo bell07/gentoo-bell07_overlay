@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>web.alexander@web.de</email>
+		<name>Alexander Weber</name>
+	</maintainer>
+	<longdescription>
+		Gamehaven is a fullscreen game launcher for the living room and
+		handhelds. It lists the games of the configured sources (Lutris,
+		Steam, Moonlight and desktop entries), shows them in a carousel, a
+		home page and a grid, and starts the selected game with a gamepad,
+		touch, mouse or keyboard.
+	</longdescription>
+	<use>
+		<flag name="X">Close game windows through X11</flag>
+		<flag name="dbus">In-game overlay through InputPlumber (libdbus)</flag>
+		<flag name="sqlite">Read the Lutris game database directly</flag>
+		<flag name="wayland">Close game windows through the Wayland foreign-toplevel protocol</flag>
+	</use>
+</pkgmetadata>
