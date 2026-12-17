@@ -6,9 +6,9 @@ inherit cmake optfeature
 
 DESCRIPTION="Fullscreen game launcher for the living room and handhelds"
 HOMEPAGE="https://gitlab.com/bell07/gamehaven"
-SRC_URI="https://gitlab.com/bell07/gamehaven/-/archive/v0.1.0-alpha/gamehaven-v0.1.0-alpha.tar.gz -> ${P}.tar.gz"
+SRC_URI="https://gitlab.com/bell07/gamehaven/-/archive/v0.1.0-alpha2/gamehaven-v0.1.0-alpha2.tar.gz -> ${P}.tar.gz"
 
-S="${WORKDIR}/gamehaven-v0.1.0-alpha"
+S="${WORKDIR}/gamehaven-v0.1.0-alpha2"
 
 LICENSE="GPL-3+"
 SLOT="0"
