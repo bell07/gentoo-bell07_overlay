@@ -6,15 +6,21 @@ inherit cmake optfeature
 
 DESCRIPTION="Fullscreen game launcher for the living room and handhelds"
 HOMEPAGE="https://gitlab.com/bell07/gamehaven"
-SRC_URI="https://gitlab.com/bell07/gamehaven/-/archive/v0.1.0-alpha2/gamehaven-v0.1.0-alpha2.tar.gz -> ${P}.tar.gz"
 
-S="${WORKDIR}/gamehaven-v0.1.0-alpha2"
+# The git tag of this version: 0.1.0_alpha2 -> v0.1.0-alpha2. Gentoo spells
+# pre-releases with an underscore, git with a dash.
+MY_PV="${PV//_/-}"
+MY_P="gamehaven-v${MY_PV}"
+
+SRC_URI="https://gitlab.com/bell07/gamehaven/-/archive/v${MY_PV}/${MY_P}.tar.gz -> ${P}.tar.gz"
+
+S="${WORKDIR}/${MY_P}"
 
 LICENSE="GPL-3+"
 SLOT="0"
 KEYWORDS="~amd64 ~arm64"
 
-IUSE="X dbus sqlite test wayland"
+IUSE="X dbus nls sqlite test wayland"
 
 # SDL2, SDL2_image, SDL2_ttf and nlohmann-json are always needed.
 RDEPEND="
@@ -30,6 +36,7 @@ RDEPEND="
 DEPEND="${RDEPEND}"
 BDEPEND="
 	dev-build/cmake
+	nls? ( sys-devel/gettext )
 	wayland? ( dev-util/wayland-scanner )
 	test? ( dev-lang/python )
 "
