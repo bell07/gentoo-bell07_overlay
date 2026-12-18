@@ -7,7 +7,7 @@ inherit cmake optfeature
 DESCRIPTION="Fullscreen game launcher for the living room and handhelds"
 HOMEPAGE="https://gitlab.com/bell07/gamehaven"
 
-# The git tag of this version: 0.1.0_alpha2 -> v0.1.0-alpha2. Gentoo spells
+# The git tag of this version: 0.2_alpha -> v0.2-alpha. Gentoo spells
 # pre-releases with an underscore, git with a dash.
 MY_PV="${PV//_/-}"
 MY_P="gamehaven-v${MY_PV}"
@@ -28,6 +28,7 @@ RDEPEND="
 	media-libs/libsdl2
 	media-libs/sdl2-image
 	media-libs/sdl2-ttf
+	net-misc/curl
 	X? ( x11-libs/libX11 )
 	dbus? ( sys-apps/dbus )
 	sqlite? ( dev-db/sqlite )
