@@ -134,7 +134,6 @@ RDEPEND+=" admin? (
 	sys-apps/gptfdisk
 	sys-apps/hdparm
 	sys-apps/arch-chroot
-	sys-apps/system-chroot
 	sys-block/f3
 	sys-block/partimage
 	sys-fs/btrfs-progs
