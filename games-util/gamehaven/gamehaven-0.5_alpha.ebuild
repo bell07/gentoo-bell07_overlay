@@ -60,7 +60,7 @@ src_configure() {
 pkg_postinst() {
 	if use dbus; then
 		optfeature \
-			"the in-game overlay (InputPlumber support)" \
+			"the in-game overlay, gamepad profiles and gamepad type (InputPlumber support)" \
 			games-util/inputplumber
 	fi
 }
