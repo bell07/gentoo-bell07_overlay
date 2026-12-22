@@ -6,7 +6,7 @@
 		<name>Alexander Weber</name>
 	</maintainer>
 	<longdescription>
-		Gamehaven is a fullscreen game launcher for the living room and
+		Gamehaven is a fullscreen game library for the living room and
 		handhelds. It lists the games of the configured sources (Lutris,
 		Steam, Moonlight, desktop entries and Pegasus metadata lists), shows
 		them in a carousel, a home page and a grid, and starts the selected
@@ -14,8 +14,14 @@
 	</longdescription>
 	<use>
 		<flag name="X">Close game windows through X11</flag>
-		<flag name="dbus">In-game overlay, gamepad profile and type through InputPlumber (libdbus)</flag>
-		<flag name="sqlite">Read the Lutris game database directly</flag>
+		<flag name="alsa">Volume and mute through ALSA (libasound)</flag>
+		<flag name="curl">Fetch game descriptions from the Lutris and Steam pages (libcurl)</flag>
+		<flag name="dbus">In-game overlay, gamepad profile and target through InputPlumber, and power off and brightness through logind/elogind (libdbus); without it a configured poweroff-command and the sysfs brightness still work</flag>
+		<flag name="nls">German translation (gettext); without it the interface stays English</flag>
+		<flag name="pipewire">Volume and mute through PipeWire (libpipewire)</flag>
+		<flag name="pulse">Volume and mute through PulseAudio (libpulse)</flag>
+		<flag name="sqlite">Read the Lutris game database directly; without it Lutris is listed through its command line</flag>
+		<flag name="udev">Read batteries, backlights and input devices through libudev; without it their sysfs entries are read directly</flag>
 		<flag name="wayland">Close game windows through the Wayland foreign-toplevel protocol</flag>
 	</use>
 </pkgmetadata>
