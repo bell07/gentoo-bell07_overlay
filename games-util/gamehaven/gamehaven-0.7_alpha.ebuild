@@ -28,7 +28,7 @@ RDEPEND="
 	media-libs/libsdl2
 	media-libs/sdl2-image
 	media-libs/sdl2-ttf
-	X? ( x11-libs/libX11 )
+	X? ( x11-libs/libX11 x11-libs/libXext )
 	alsa? ( media-libs/alsa-lib )
 	curl? ( net-misc/curl )
 	dbus? ( sys-apps/dbus )
