@@ -4,7 +4,7 @@ EAPI=8
 
 inherit cmake optfeature
 
-DESCRIPTION="Fullscreen game library for the living room and handhelds"
+DESCRIPTION="Fullscreen game library for TVs, handhelds, tablets and desktops"
 HOMEPAGE="https://gitlab.com/bell07/gamehaven"
 
 # The git tag of this version: 0.X_alpha -> v0.X-alpha. Gentoo spells
