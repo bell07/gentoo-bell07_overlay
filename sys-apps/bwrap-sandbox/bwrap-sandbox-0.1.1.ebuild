@@ -21,6 +21,9 @@ BDEPEND="${RDEPEND}"
 
 DOCS=( README.md SPECIFICATION.md AGENTS.md )
 
+# No build step: the Makefile's default target installs directly.
+src_compile() { :; }
+
 src_install() {
 	emake PREFIX=/usr DESTDIR="${D}" install
 	einstalldocs
