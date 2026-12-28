@@ -21,6 +21,14 @@ BDEPEND="${RDEPEND}"
 
 DOCS=( README.md SPECIFICATION.md AGENTS.md )
 
+# src_compile is intentionally a no-op.
+# Without this, Portage's 'src_compile' default handler calls 'emake'
+# (the Makefile default target) which runs 'make install' without
+# PREFIX/DESTDIR, causing 'ACCESS DENIED' because /usr/local/bin
+# is not writable. Emaking with PREFIX=/usr DESTDIR="${D}" install
+# from src_install works correctly.
+src_compile() { :; }
+
 src_install() {
 	emake PREFIX=/usr DESTDIR="${D}" install
 	einstalldocs
