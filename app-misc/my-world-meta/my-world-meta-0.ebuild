@@ -170,7 +170,6 @@ RDEPEND+=" admin? (
 # Note:
 # Supertux does not build on switch, therefore excluded from arm64.
 # Lutris requires desktop-portal that requires pipewire that does not build.
-# Use gamehub instead.
 RDEPEND+=" gaming? (
 	app-benchmarks/glmark2
 	app-benchmarks/vkmark
@@ -178,6 +177,8 @@ RDEPEND+=" gaming? (
 	games-action/supertuxkart
 	games-emulation/dosbox-staging
 	games-emulation/dosbox-x
+	games-util/fundus
+	games-util/inputplumber
 	media-libs/openglide-xtra
 	net-misc/moonlight
 	amd64? (
@@ -186,8 +187,8 @@ RDEPEND+=" gaming? (
 		app-emulation/wine-proton
 		app-emulation/wine-staging
 		app-emulation/winetricks
+		games-util/gamemode
 	)
-	nsw? ( games-util/gamehub )
 	!nsw? (
 		games-util/lutris
 	)
