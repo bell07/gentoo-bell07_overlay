@@ -5,14 +5,14 @@ EAPI=8
 inherit cmake optfeature
 
 DESCRIPTION="Fullscreen game library for TVs, handhelds, tablets and desktops"
-HOMEPAGE="https://gitlab.com/bell07/gamehaven"
+HOMEPAGE="https://gitlab.com/bell07/fundus"
 
 # The git tag of this version: 0.X_alpha -> v0.X-alpha. Gentoo spells
 # pre-releases with an underscore, git with a dash.
 MY_PV="${PV//_/-}"
-MY_P="gamehaven-v${MY_PV}"
+MY_P="fundus-v${MY_PV}"
 
-SRC_URI="https://gitlab.com/bell07/gamehaven/-/archive/v${MY_PV}/${MY_P}.tar.gz -> ${P}.tar.gz"
+SRC_URI="https://gitlab.com/bell07/fundus/-/archive/v${MY_PV}/${MY_P}.tar.gz -> ${P}.tar.gz"
 
 S="${WORKDIR}/${MY_P}"
 
@@ -52,17 +52,17 @@ DOCS=( README.md AGENTS.md SPECIFICATION.md DESIGN.md )
 
 src_configure() {
 	local mycmakeargs=(
-		-DGAMEHAVEN_WITH_ALSA=$(usex alsa)
-		-DGAMEHAVEN_WITH_CURL=$(usex curl)
-		-DGAMEHAVEN_WITH_DBUS=$(usex dbus)
-		-DGAMEHAVEN_WITH_NLS=$(usex nls)
-		-DGAMEHAVEN_WITH_PIPEWIRE=$(usex pipewire)
-		-DGAMEHAVEN_WITH_PULSE=$(usex pulse)
-		-DGAMEHAVEN_WITH_SQLITE3=$(usex sqlite)
-		-DGAMEHAVEN_WITH_UDEV=$(usex udev)
-		-DGAMEHAVEN_WITH_WAYLAND=$(usex wayland)
-		-DGAMEHAVEN_WITH_X11=$(usex X)
-		-DGAMEHAVEN_BUILD_TESTS=$(usex test)
+		-DFUNDUS_WITH_ALSA=$(usex alsa)
+		-DFUNDUS_WITH_CURL=$(usex curl)
+		-DFUNDUS_WITH_DBUS=$(usex dbus)
+		-DFUNDUS_WITH_NLS=$(usex nls)
+		-DFUNDUS_WITH_PIPEWIRE=$(usex pipewire)
+		-DFUNDUS_WITH_PULSE=$(usex pulse)
+		-DFUNDUS_WITH_SQLITE3=$(usex sqlite)
+		-DFUNDUS_WITH_UDEV=$(usex udev)
+		-DFUNDUS_WITH_WAYLAND=$(usex wayland)
+		-DFUNDUS_WITH_X11=$(usex X)
+		-DFUNDUS_BUILD_TESTS=$(usex test)
 	)
 	cmake_src_configure
 }
