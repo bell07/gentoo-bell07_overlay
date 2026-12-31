@@ -1,0 +1,46 @@
+# Reason: uhid-virt 0.0.8 uses obsolete hid_report_type_HID_* constants from
+# <linux/hid.h>, while uhidrs-sys 1.0.4 generates uhid_report_type_UHID_*
+# from <linux/uhid.h> (UHID_FEATURE=0, UHID_OUTPUT=1, UHID_INPUT=2), so the
+# crate fails to compile with E0425 and would send the wrong rtype to /dev/uhid
+# (HID_INPUT_REPORT = 0 means UHID_FEATURE_REPORT in the UHID protocol).
+# Verbatim upstream fix: commit 6b9357491e46b956b27def03742556bdad04e59a
+# ("fix const names", PR #7, blindedone1458), unreleased on crates.io.
+From 6b9357491e46b956b27def03742556bdad04e59a Mon Sep 17 00:00:00 2001
+From: blindedone1458 <mman002@neuric.net>
+Date: Fri, 7 Jun 2024 12:01:19 -0500
+Subject: [PATCH] fix const names
+
+---
+ src/codec.rs | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/src/codec.rs b/src/codec.rs
+index c3346ba..6e5f32c 100644
+--- a/src/codec.rs
++++ b/src/codec.rs
+@@ -165,7 +165,7 @@ impl<'a> From<InputEvent<'a>> for sys::uhid_event {
+                     .enumerate()
+                     .for_each(|(i, x)| payload.data[i] = *x);
+                 payload.size = data.len() as u16;
+-                payload.rtype = sys::hid_report_type_HID_OUTPUT_REPORT as u8;
++                payload.rtype = sys::uhid_report_type_UHID_OUTPUT_REPORT as u8;
+             }
+             InputEvent::OutputEv { type_, code, value } => {
+                 event.type_ = sys::uhid_event_type___UHID_LEGACY_OUTPUT_EV;
+@@ -195,7 +195,7 @@ impl<'a> From<InputEvent<'a>> for sys::uhid_event {
+                 let payload = unsafe { &mut event.u.feature };
+                 payload.id = id;
+                 payload.rnum = report_num;
+-                payload.rtype = sys::hid_report_type_HID_INPUT_REPORT as u8;
++                payload.rtype = sys::uhid_report_type_UHID_INPUT_REPORT as u8;
+             }
+             InputEvent::FeatureAnswer { err, id, data, .. } => {
+                 event.type_ = sys::uhid_event_type_UHID_GET_REPORT_REPLY;
+@@ -220,7 +220,7 @@ impl<'a> From<InputEvent<'a>> for sys::uhid_event {
+                 payload.size = data.len() as u16;
+                 payload.id = id;
+                 payload.rnum = report_num;
+-                payload.rtype = sys::hid_report_type_HID_INPUT_REPORT as u8;
++                payload.rtype = sys::uhid_report_type_UHID_INPUT_REPORT as u8;
+             }
+         };
