@@ -1,0 +1,11 @@
+# Stage is only @world without my-world: every my-world-meta feature is
+# turned off here (the base/portage chain already skips the desktop
+# targets; +minimal drops the non-minimal extras). The desktop profiles
+# (my_switch_desktop*) keep getting gaming etc. from devices/switch.
+app-misc/my-world-meta minimal -admin -alsa -bell07-config -bluetooth -cdr -elogind -gaming -gui -mediacenter -multiuser -networkmanager -nsw -pipewire -pulseaudio -sfw-desktop -vaapi -video_cards_intel -vulkan -wayland -workstation -X -xfce -wifi
+
+# Stage builds the plain arm64 rootfs: no Switch hardware integration
+# (overrides the bootstack/kernel-bin/wifi/initramfs settings of
+# devices/switch).
+sys-apps/nintendo-switch-meta -bootstack -dock-handler -initramfs -joystick -kernel-sources -kernel-bin -vulkan -wifi
+
