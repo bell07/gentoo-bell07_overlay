@@ -1,46 +1,66 @@
+# bell07 overlay (all packages of this overlay are testing-keyworded,
+# no version pin needed; live (9999*) packages get **;
+# switch overlay packages are the exception)
+app-accessibility/wvkbd ~amd64
+app-benchmarks/glmark2 ~amd64
+app-benchmarks/vkmark **
+app-emulation/dxvk-sarek ~amd64
+app-misc/my-gentoo-config **
+app-misc/my-world-meta ~amd64
+games-arcade/super-mario-bros-remastered ~amd64
+games-arcade/tsc **
+games-util/fundus ~amd64
+games-util/inputplumber ~amd64
+games-util/lutris-ui **
+games-util/opengamepadui ~amd64
+games-util/pegasus **
+games-util/skyscraper ~amd64
+gui-apps/desktop-icons **
+gui-wm/sfw-desktop **
+media-libs/openglide-xtra **
+sys-apps/bwrap-sandbox ~amd64
+sys-apps/system-chroot ~amd64
+sys-kernel/kernel-cfg ~amd64
+sys-kernel/neptune-kernel ~amd64
+sys-kernel/neptune-sources ~amd64
+virtual/linux-sources ~amd64
+x11-misc/dock-hotplug **
+
 # System
 =app-portage/no-distcc-env-9999 **
-
-# Misc
-=sys-boot/woeusb-ng-0.2.12-r1 ~amd64
 
 # Desktop
 =app-crypt/fcrackzip-1.0 ~amd64
 =app-editors/janus-0.9.8  ~amd64
 =dev-libs/libscfg-0.2.0 ~amd64
-=gui-apps/gtklock-4.0.0
+=gui-apps/gtklock-4.0.0  ~amd64
 =gui-apps/lswt-2.0.0 ~amd64
 =gui-apps/kanshi-1.9.0 ~amd64
-=gui-apps/sfwbar-1.0_beta17
-=gui-apps/wlogout-1.2.2-r1
+=gui-apps/sfwbar-1.0_beta17  ~amd64
+=gui-apps/wlogout-1.2.2-r1  ~amd64
 =gui-apps/wlr-randr-0.5.0 ~amd64
-=gui-libs/gtk-session-lock-0.2.0-r6
+=gui-libs/gtk-session-lock-0.2.0-r6  ~amd64
 =gui-libs/libsfdo-0.1.4 ~amd64
-=gui-libs/wlroots-0.20.1 ~amd64
-=gui-wm/labwc-0.20.3 ~amd64
-=xfce-extra/xfce4-panel-profiles-1.1.1-r1 ~amd64
+=gui-wm/labwc-0.20.4 ~amd64
+=xfce-extra/xfce4-panel-profiles-1.1.2 ~amd64
 
 # Media center
 =media-plugins/kodi-inputstream-adaptive-21.5.26 ~amd64
 =media-plugins/kodi-inputstream-rtmp-21.1.2 ~amd64
 =media-plugins/kodi-peripheral-joystick-21.1.23 ~amd64
 =media-plugins/kodi-pvr-hts-21.2.6 ~amd64
-=media-plugins/kodi-pvr-iptvsimple-21.10.2 ~amd64
+=media-plugins/kodi-pvr-iptvsimple-21.11.0 ~amd64
 
 # Gaming / Game dependencies
 =app-emulation/wine-staging-11.23 ~amd64
-=app-emulation/winetricks-20250102-r1 ~amd64
 =games-util/joystick-1.8.1 ~amd64
-=gui-wm/gamescope-3.17.3 ~amd64
 =dev-libs/angelscript-2.39.0 ~amd64
-=dev-libs/teakra-20220224-r1 ~amd64
+=dev-libs/teakra-20250824 ~amd64
 =dev-python/moddb-0.13.0 ~amd64
 =dev-python/pypresence-4.6.2 ~amd64
 =dev-python/pysdl2-0.9.17 ~amd64
 =net-libs/libcurl-debian-4 ~amd64
 =net-misc/moonlight-6.2.0 ~amd64
 =media-libs/iir1-1.11.1 ~amd64
-=media-libs/libdisplay-info-0.4.0 ~amd64
-=media-libs/openglide-xtra-9999-r1 ~amd64
 =media-libs/vkroots-0_p20240430 ~amd64
 =sys-libs/libudev-compat-186-r1 ~amd64

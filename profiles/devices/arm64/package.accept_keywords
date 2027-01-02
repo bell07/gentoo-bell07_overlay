@@ -1,12 +1,30 @@
+# bell07 overlay (all packages of this overlay are testing-keyworded,
+# no version pin needed; live (9999*) packages get **;
+# switch overlay packages are the exception)
+app-accessibility/wvkbd ~arm64
+app-benchmarks/glmark2 ~arm64
+app-benchmarks/vkmark **
+app-misc/my-gentoo-config **
+app-misc/my-world-meta ~arm64
+games-util/fundus ~arm64
+games-util/inputplumber ~arm64
+games-util/pegasus **
+gui-apps/desktop-icons **
+gui-wm/sfw-desktop **
+media-libs/openglide-xtra **
+sys-apps/system-chroot ~arm64
+sys-kernel/raspberrypi-kernel ~arm64
+virtual/linux-sources ~arm64
+x11-misc/dock-hotplug **
+
 # Use slower version with vulkan enabled
 =sys-libs/jetson-tx1-drivers-32.7.1-r2  ~arm64
 
 # Admin
-=app-admin/testdisk-7.2 ~arm64
 =app-antivirus/clamtk-6.18-r2 **
 =app-antivirus/fangfrisch-1.9.3 **
 =app-misc/evtest-1.36 ~arm64
-=dev-libs/libfilezilla-0.57.0 ~arm64
+=dev-libs/libfilezilla-0.60.1 ~arm64
 =dev-perl/Cairo-1.109.0-r1 ~arm64
 =dev-perl/Cairo-GObject-1.5.0-r1 ~arm64
 =dev-perl/Glib-Object-Introspection-0.52.0 ~arm64
@@ -15,19 +33,19 @@
 =games-util/joystick-1.8.1 ~*
 =media-video/guvcview-2.2.2 *
 =net-analyzer/nettop-0.2.3-r2 ~arm64
-=net-fs/autofs-5.1.9-r2 ~arm64
-=net-ftp/filezilla-3.71.1 ~arm64
-=net-libs/fzssh-1.4.0 ~arm64
+=net-fs/autofs-5.2.1 ~arm64
+=net-ftp/filezilla-3.72.1 ~arm64
+=net-libs/fzssh-1.5.2 ~arm64
 =sys-apps/gsmartcontrol-2.0.1 **
-=sys-block/f3-9.0 ~arm64
-=sys-block/gparted-1.7.0 ~arm64
+=sys-block/f3-10.0 ~arm64
+=sys-block/gparted-1.8.1 ~arm64
 =sys-fs/ddrescue-1.30 ~arm64
 =sys-fs/ext4magic-0.3.2-r2 ~arm64
 =sys-fs/exfatprogs-1.4.5 ~arm64
 =sys-power/acpilight-1.2-r5 *
 =sys-power/powertop-2.15 ~arm64
 =x11-drivers/xf86-input-joystick-1.6.4 ~arm64
-=x11-misc/autorandr-1.15-r1 *
+=x11-misc/autorandr-1.15-r2 *
 
 # Audio
 =media-sound/pavucontrol-6.1-r1 ~arm64
@@ -36,47 +54,46 @@
 =gui-libs/greetd-0.10.3-r1 ~arm64
 
 # XFCE
-=app-accessibility/onboard-1.4.4.5 ~arm64
 =dev-util/meld-3.24.1 ~arm64
-=sci-calculators/qalculate-gtk-5.8.2 ~arm64
 =x11-misc/menulibre-2.4.0 *
 =x11-themes/arc-theme-20221218-r1 ~arm64
-=x11-themes/elementary-xfce-icon-theme-0.21-r1 ~*
+=x11-themes/elementary-xfce-icon-theme-0.23 *
 =x11-themes/gtk-engines-murrine-0.98.2-r3 ~arm64
-=x11-themes/light-themes-20.10-r2 *
+=x11-themes/light-themes-24.04 *
 =x11-themes/murrine-themes-0.98.11-r1 ~arm64
 =x11-themes/xfwm4-themes-4.10.0-r2 *
-=xfce-extra/thunar-archive-plugin-0.6.0 ~arm64
+=xfce-extra/thunar-archive-plugin-0.7.0 ~arm64
 =xfce-extra/thunar-media-tags-plugin-0.6.0 *
-=xfce-extra/xfce4-cpufreq-plugin-1.3.0 ~arm64
-=xfce-extra/xfce4-cpugraph-plugin-1.3.0 ~arm64
+=xfce-extra/xfce4-cpufreq-plugin-1.3.1 ~arm64
+=xfce-extra/xfce4-cpugraph-plugin-1.3.1 ~arm64
 =xfce-extra/xfce4-mount-plugin-1.2.0 *
-=xfce-extra/xfce4-screensaver-4.18.4 ~arm64
-=xfce-extra/xfce4-screenshooter-1.11.3 ~arm64
+=xfce-extra/xfce4-screensaver-4.20.3 ~arm64
+=xfce-extra/xfce4-screenshooter-1.11.4 ~arm64
 =xfce-extra/xfce4-sensors-plugin-1.5.0 *
-=xfce-extra/xfce4-volumed-pulse-0.2.5 ~arm64
+=xfce-extra/xfce4-volumed-pulse-0.3.1 ~arm64
 =xfce-extra/xfce4-whiskermenu-plugin-2.10.1-r1 ~arm64
-=xfce-extra/xfce4-netload-plugin-1.5.0 *
-=xfce-extra/xfce4-panel-profiles-1.1.1-r1 ~*
-=xfce-extra/xfce4-taskmanager-1.6.0-r1 ~arm64
+=xfce-extra/xfce4-netload-plugin-1.5.1 ~arm64
+=xfce-extra/xfce4-panel-profiles-1.1.2 ~*
+=xfce-extra/xfce4-taskmanager-1.6.1 ~arm64
 
 # Wayland
 =dev-libs/libscfg-0.2.0 ~arm64
 =gui-libs/libsfdo-0.1.4 ~arm64
-=gui-apps/kanshi-1.8.0-r1 ~arm64
+=gui-apps/kanshi-1.9.0 ~arm64
 =gui-apps/lswt-2.0.0 ~*
-=gui-apps/wlr-randr-0.4.1 ~arm64
-=gui-wm/gamescope-3.16.22 ~*
-=gui-wm/labwc-0.9.6 ~*
+=gui-apps/wlr-randr-0.5.0 ~arm64
+=gui-wm/gamescope-3.17.4 *
+=gui-wm/labwc-0.20.4 ~arm64
 =media-libs/vkroots-0_p20240430 ~*
 =x11-misc/ydotool-1.0.4-r4 *
 
 # Games launcher
 =games-util/gamehub-0.16.3.2-r2 ~*
-=games-util/lutris-0.5.22-r1 ~*
-=dev-python/evdev-1.9.2 ~arm64
-=dev-python/pypresence-4.6.1 ~*
+=games-util/lutris-0.5.23 ~*
+=dev-python/evdev-2.0.0 ~arm64
+=dev-python/pypresence-4.6.2 ~*
 =dev-python/moddb-0.13.0 ~*
+=net-libs/libiio-0.26-r5 *
 =net-misc/moonlight-6.2.0 ~arm64
 
 # required by games-arcade/supertux
@@ -85,45 +102,27 @@
 # required by games-action/supertuxkart
 =dev-cpp/libmcpp-2.7.2_p5-r2 ~arm64
 =dev-libs/angelscript-2.39.0 ~arm64
-=games-action/supertuxkart-1.3 ~arm64
+=games-action/supertuxkart-1.5 ~arm64
 
 # WII Emulator games-emulation/dolphin
 =media-libs/cubeb-0.2_p20260421 ~arm64
-=media-libs/libsdl3-3.2.26 ~arm64
 =media-libs/libsfml-3.0.1 ~arm64
-=net-libs/enet-1.3.18 ~arm64
 
 # dosbox / dosbox-x
-=games-emulation/dosbox-staging-0.83.1 ~*
-=games-emulation/dosbox-x-2026.10.01 ~*
+=games-emulation/dosbox-staging-0.83.1-r1 ~*
+=games-emulation/dosbox-x-2026.12.1 ~*
 =media-libs/iir1-1.11.1 ~*
-=media-libs/openglide-xtra-9999-r1 ~*
-=media-libs/sdl2-net-2.2.0 ~arm64
-=media-sound/fluid-soundfont-3.1 ~arm64
-
-# Fonts
-=media-fonts/courier-prime-1.203 ~arm64
-=media-fonts/crosextrafonts-caladea-20130214  ~arm64
-=media-fonts/crosextrafonts-carlito-20130920-r1  ~arm64
-=media-fonts/fonts-meta-3-r1  ~arm64
-=media-fonts/oldstandard-2.2-r1  ~arm64
-=media-fonts/open-sans-1-r1 ~arm64
-=media-fonts/powerline-symbols-20170508  ~arm64
-=media-fonts/quivira-4.1  ~arm64
-=media-fonts/signika-1.001  ~arm64
-=media-fonts/ubuntu-font-family-0.83-r1 ~arm64
 
 # Kodi
-=media-plugins/kodi-game-libretro-21.0.11 ~*
-=media-plugins/kodi-game-libretro-bnes-0.83.0.34 ~*
-=media-plugins/kodi-game-libretro-snes9x-1.63.0.55 ~*
-=media-plugins/kodi-inputstream-adaptive-21.5.18 ~*
+=media-plugins/kodi-game-libretro-22.10.0 ~*
+=media-plugins/kodi-game-libretro-bnes-0.83.0.38 ~*
+=media-plugins/kodi-game-libretro-snes9x-1.63.0.66 ~*
+=media-plugins/kodi-inputstream-adaptive-21.5.26 ~*
 =media-plugins/kodi-inputstream-rtmp-21.1.2 ~*
 =media-plugins/kodi-peripheral-joystick-21.1.23 ~*
 =media-plugins/kodi-pvr-hts-21.2.6 ~*
 
 # Retroarch
-=dev-cpp/tinygltf-2.9.6 **
 =dev-libs/dynarmic-6.7.0 **
 =dev-libs/mcl-0.1.14 ~arm64
 =dev-libs/microprofile-4.0 **
@@ -133,11 +132,11 @@
 =dev-libs/teakra-20250824 **
 =games-emulation/snes9x-1.63 **
 =media-libs/imgui-1.92.8-r1 **
-=media-libs/implot-0.17 **
+=media-libs/implot-1.0-r1 ~*
 =media-libs/jg-2.0.0 ~arm64
 =media-libs/libchdr-0.3.0 ~arm64
-=media-libs/libsoundtouch-2.4.0 ~arm64
+=media-libs/libsoundtouch-2.4.0-r1 ~arm64
 =media-libs/rtmidi-6.1.0 ~arm64
-=media-libs/VulkanMemoryAllocator-3.5.0 ~arm64
-=sys-devel/rgbds-0.5.1 ~arm64
 
+# entries maintained by skills/overlay-maintenance
+=games-arcade/supertux-0.7.0.1 ~arm64
