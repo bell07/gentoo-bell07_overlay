@@ -1,8 +1,8 @@
 EAPI="7"
-KEYWORDS="amd64 arm64"
+KEYWORDS="~amd64 ~arm64"
 SLOT="0"
 
-IUSE="admin +bell07-config bluetooth cdr gaming gui minimal mediacenter multiuser networkmanager nsw pulseaudio sfw-desktop vaapi video_cards_intel vulkan wayland workstation X xfce wifi"
+IUSE="admin alsa +bell07-config bluetooth cdr elogind gaming gui minimal mediacenter multiuser networkmanager nsw pipewire pulseaudio sfw-desktop vaapi video_cards_intel vulkan wayland workstation X xfce wifi"
 HOMEPAGE="https://github.com/bell07/gentoo-bell07_overlay"
 
 DESCRIPTION="My favorite software preselection - meta package"
@@ -79,7 +79,7 @@ RDEPEND+=" cdr? (
 )"
 
 # Advanced Audio setup
-RDEPEND+=" pulseaudio? (
+RDEPEND+=" alsa? (
 	media-sound/alsa-utils
 )"
 
@@ -187,7 +187,7 @@ RDEPEND+=" gaming? (
 		app-emulation/wine-proton
 		app-emulation/wine-staging
 		app-emulation/winetricks
-		games-util/gamemode
+		elogind? ( games-util/gamemode )
 	)
 	!nsw? (
 		games-util/lutris
@@ -216,14 +216,14 @@ RDEPEND+=" gui? (
 	|| ( www-client/firefox www-client/firefox-bin )
 	bluetooth? ( net-wireless/blueman )
 
-	amd64? (
-		games-util/gamemode
-	)
-
 	networkmanager? ( gnome-extra/nm-applet )
 
 	pulseaudio? (
 		media-sound/pavucontrol
+	)
+
+	pipewire? (
+		media-sound/pwvucontrol
 	)
 
 	multiuser? (
@@ -324,6 +324,5 @@ RDEPEND+="
 		xfce-extra/xfce4-taskmanager
 		xfce-extra/xfce4-whiskermenu-plugin
 		cdr? ( app-cdr/xfburn )
-		wayland? ( gui-wm/labwc )
 		X? ( x11-themes/xfwm4-themes )
 	)"

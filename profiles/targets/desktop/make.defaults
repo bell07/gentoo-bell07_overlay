@@ -1,5 +1,5 @@
 # Ususal desktop hardware
-USE="pulseaudio pipewire"          # Audio managers
+USE="pipewire"                     # Audio manager
 USE="$USE bluetooth"               # Bluetooth
 USE="$USE scanner printsupport"    # Printer and scanner
 USE="$USE bluray bdplus aacs"      # Bluray disks (or images)
