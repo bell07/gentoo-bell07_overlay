@@ -1,0 +1,7 @@
+# Headless server: no GUI, no media center, no X stack.
+# Gaming is not forced off: it will be enabled later (game streaming via
+# sunshine), the machine's own /etc/portage turns it on.
+app-misc/my-world-meta -gui -mediacenter -X
+
+# avahi[gtk] pulls in gtk+[X] -> cairo[X] on a headless system
+net-dns/avahi -gtk
