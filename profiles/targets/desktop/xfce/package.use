@@ -1,3 +1,6 @@
+# Xfce default apps
+xfce-base/xfce4-meta archive editor image search
+
 # XFCE defaults, disabled for wayland - reenabled for xfce
 xfce-base/thunar trash-panel-plugin
 

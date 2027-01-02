@@ -1,8 +1,5 @@
 # Keepassxc plugins
-app-admin/keepassxc autotype browser
-
-# Prefer xarchiver UI
-app-arch/p7zip -wxwidgets
+app-admin/keepassxc browser
 
 # Required by gnome-extra/nm-applet-1.36.0::gentoo[appindicator]
 dev-libs/libdbusmenu gtk3
@@ -35,9 +32,6 @@ net-fs/samba client
 # Usual compression
 sys-fs/squashfs-tools lzo
 
-# Set kernel symlink by default
-sys-kernel/gentoo-sources symlink
-
 # Bluetooth means connection trough modem. I do not use any modems anymore
 net-misc/networkmanager -bluetooth -gtk-doc
 
@@ -47,24 +41,17 @@ games-emulation/retroarch-assets ozone xmb
 
 # Required by misc gaming software
 dev-qt/qtwebchannel qml
-sys-libs/zlib minizip
-virtual/zlib minizip
 
 # Required by www-client/firefox
 media-libs/libvpx postproc
 
 # Required by media-tv/kodi
-media-video/ffmpeg openssl libxml2
+media-video/ffmpeg openssl
 net-misc/curl http2
 
 # Required by net-ftp/filezilla
 dev-libs/libpcre2 pcre32
 
-# No qt6 UI available yet
-net-print/hplip qt5
-
-# Xfce default apps
-xfce-base/xfce4-meta archive editor image search
 
 # There is no reason for windowed mode with moonlight
 net-misc/moonlight embedded

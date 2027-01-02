@@ -5,8 +5,8 @@ gui-libs/wlroots X
 # Dependencies required by applications still dependent on X.
 ## app-emulation/wine-proton + app-emulation/wine-staging (11)
 ### Wine is still not ready for wayland only
-app-emulation/wine-staging X xcomposite xinerama
-app-emulation/wine-proton X xcomposite xinerama
+app-emulation/wine-staging X xinerama
+app-emulation/wine-proton X xinerama
 media-libs/vulkan-loader X
 dev-util/vulkan-tools X
 
