@@ -14,6 +14,7 @@ inherit git-r3
 
 LICENSE="GPL-3"
 SLOT="0"
+KEYWORDS=""
 
 RDEPEND="gui-libs/gtk-layer-shell"
 DEPEND="$RDEPEND"

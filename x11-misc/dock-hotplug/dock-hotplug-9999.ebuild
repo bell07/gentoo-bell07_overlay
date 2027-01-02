@@ -12,7 +12,7 @@ EGIT_BRANCH="master"
 
 LICENSE="GPL-3"
 SLOT="0"
-KEYWORDS="amd64 arm64"
+KEYWORDS=""
 
 RDEPEND="!app-eselect/eselect-nintendo-switch-dock-handler
          app-admin/sudo

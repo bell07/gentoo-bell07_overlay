@@ -14,7 +14,7 @@ EGIT_REPO_URI="https://github.com/bell07/${PN}"
 EGIT_BRANCH="main"
 
 LICENSE="GPL-3+"
-KEYWORDS="amd64"
+KEYWORDS=""
 SLOT="0"
 
 RDEPEND="

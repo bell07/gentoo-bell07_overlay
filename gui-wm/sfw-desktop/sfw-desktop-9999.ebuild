@@ -5,7 +5,7 @@ EAPI="8"
 
 inherit git-r3 optfeature
 
-KEYWORDS="amd64 arm64"
+KEYWORDS=""
 SLOT="0"
 
 IUSE="l10n_de upower"

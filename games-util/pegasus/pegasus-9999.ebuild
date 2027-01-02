@@ -12,6 +12,7 @@ inherit git-r3 qmake-utils xdg
 
 LICENSE="GPL-3"
 SLOT="0"
+KEYWORDS=""
 
 RDEPEND="
 dev-qt/qtmultimedia:6[qml]

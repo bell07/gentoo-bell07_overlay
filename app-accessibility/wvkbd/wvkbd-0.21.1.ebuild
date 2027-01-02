@@ -10,7 +10,7 @@ S="${WORKDIR}/${PN}-${PV}"
 # po/* are licensed under BSD 3-clause
 LICENSE="MIT GPL-3+"
 SLOT="0"
-KEYWORDS="amd64 arm64"
+KEYWORDS="~amd64 ~arm64"
 IUSE="+mobintl deskintl"
 REQUIRED_USE="^^ ( mobintl deskintl )"
 

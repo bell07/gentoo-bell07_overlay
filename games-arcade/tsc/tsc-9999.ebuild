@@ -15,7 +15,7 @@ inherit git-r3
 
 LICENSE="GPL-3"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS=""
 IUSE="+expat"
 
 RDEPEND="

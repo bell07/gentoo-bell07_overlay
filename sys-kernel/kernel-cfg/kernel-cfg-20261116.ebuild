@@ -1,5 +1,5 @@
 EAPI=8
-KEYWORDS="amd64"
+KEYWORDS="~amd64"
 SLOT="0"
 
 HOMEPAGE="https://github.com/bell07/bashscripts-kernel_cfg"
